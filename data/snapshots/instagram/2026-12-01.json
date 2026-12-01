@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-01T00:31:12Z",
+  "profiles": [
+    {
+      "handle": "agustinromerodiputado",
+      "followers": 19066,
+      "following": 6495,
+      "posts": 3512,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "diputadocesarvalenzuela",
+      "followers": 29049,
+      "following": 3096,
+      "posts": 483,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "raulleivacarvajal",
+      "followers": 25881,
+      "following": 5490,
+      "posts": 3510,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "guillermoramirezdiez",
+      "followers": 46142,
+      "following": 1514,
+      "posts": 2688,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "capitanarod",
+      "followers": 88563,
+      "following": 1361,
+      "posts": 1761,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "mario.olavarria.diputado",
+      "followers": 10107,
+      "following": 2208,
+      "posts": 1076,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "tatiurru",
+      "followers": 23344,
+      "following": 6713,
+      "posts": 3302,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "anamariagazmuriv",
+      "followers": 111046,
+      "following": 2067,
+      "posts": 4280,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "pierkarlezi",
+      "followers": 62428,
+      "following": 1346,
+      "posts": 1382,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "jakastadriasola",
+      "followers": 66678,
+      "following": 4293,
+      "posts": 491,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "ximenaossandon.oficial",
+      "followers": 19060,
+      "following": 4434,
+      "posts": 2531,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "danielaserranosalazar",
+      "followers": 31103,
+      "following": 3675,
+      "posts": 3032,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "diego_schalper",
+      "followers": 66209,
+      "following": 3937,
+      "posts": 4727,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "pamelajilesdiputada",
+      "followers": 366252,
+      "following": 1197,
+      "posts": 2286,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "diputadoborisbarrera",
+      "followers": 25753,
+      "following": 7556,
+      "posts": 5092,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "tamararamirezdiputada",
+      "followers": 3551,
+      "following": 1568,
+      "posts": 754,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "zandraparisi_",
+      "followers": 14221,
+      "following": 926,
+      "posts": 1050,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "cuadradoprats",
+      "followers": 9333,
+      "following": 815,
+      "posts": 849,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "jorge_alessandri",
+      "followers": 95297,
+      "following": 3290,
+      "posts": 3816,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "iraci.hassler",
+      "followers": 183605,
+      "following": 5134,
+      "posts": 5566,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "marcosbarrazag",
+      "followers": 20533,
+      "following": 1674,
+      "posts": 1761,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "hans_marowski",
+      "followers": 20695,
+      "following": 1969,
+      "posts": 769,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "juanirarrazavaldiputado",
+      "followers": 9846,
+      "following": 7470,
+      "posts": 1926,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "lorena.fries",
+      "followers": 31968,
+      "following": 2004,
+      "posts": 1577,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "diego_vergara_diputado",
+      "followers": 9861,
+      "following": 5645,
+      "posts": 1103,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "claudiamoradiputada",
+      "followers": 21490,
+      "following": 2353,
+      "posts": 1224,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "josemezapereira",
+      "followers": 15730,
+      "following": 7197,
+      "posts": 2500,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "diputadoeduardoduran",
+      "followers": 6486,
+      "following": 4007,
+      "posts": 1181,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "docfilesoficial",
+      "followers": 82073,
+      "following": 171,
+      "posts": 755,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "rojoedwards",
+      "followers": 29678,
+      "following": 4534,
+      "posts": 1711,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "valebecerra.cl",
+      "followers": 44029,
+      "following": 6251,
+      "posts": 891,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "gonzalo.winter",
+      "followers": 478169,
+      "following": 3056,
+      "posts": 2663,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "mariseka",
+      "followers": 214762,
+      "following": 4887,
+      "posts": 6821,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "lcruzcoke",
+      "followers": 70378,
+      "following": 7442,
+      "posts": 1372,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "cristianarayal",
+      "followers": 34488,
+      "following": 1228,
+      "posts": 2170,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "ignacioachurra",
+      "followers": 201651,
+      "following": 2300,
+      "posts": 666,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "felipeross.cl",
+      "followers": 7760,
+      "following": 5094,
+      "posts": 503,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "constanzahube",
+      "followers": 99953,
+      "following": 1962,
+      "posts": 1370,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "gustavogaticav",
+      "followers": 146876,
+      "following": 702,
+      "posts": 554,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "lorenapizarrosierra",
+      "followers": 22664,
+      "following": 1932,
+      "posts": 1961,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "fabiolacampillai_senadora",
+      "followers": 103835,
+      "following": 668,
+      "posts": 1877,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "emischneiderv",
+      "followers": 110099,
+      "following": 3135,
+      "posts": 1533,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "alvaro_carter_fernandez",
+      "followers": 30383,
+      "following": 3637,
+      "posts": 585,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "manueljoseossandon",
+      "followers": 44306,
+      "following": 6873,
+      "posts": 1835,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "claudiapascualsenadora",
+      "followers": 25945,
+      "following": 2077,
+      "posts": 3448,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "catadelrealcl",
+      "followers": 14283,
+      "following": 7618,
+      "posts": 1101,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "gaelyeomans",
+      "followers": 100592,
+      "following": 2122,
+      "posts": 2651,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "ebassaletti",
+      "followers": 25461,
+      "following": 2678,
+      "posts": 959,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "jaimecolomat",
+      "followers": 79240,
+      "following": 5941,
+      "posts": 6633,
+      "verified": false,
+      "private": false
+    },
+    {
+      "handle": "pancho.orregog",
+      "followers": 269822,
+      "following": 7404,
+      "posts": 906,
+      "verified": true,
+      "private": false
+    },
+    {
+      "handle": "maca_santelices",
+      "followers": 72491,
+      "following": 3104,
+      "posts": 1494,
+      "verified": true,
+      "private": false
+    }
+  ],
+  "errors": [
+    "item sin username (input=None, error='not_found')"
+  ]
+}
